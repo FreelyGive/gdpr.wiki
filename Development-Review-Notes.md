@@ -38,3 +38,8 @@ _The process for review is TBC._
 * Provides Consent entity for different types of consent.
 * Provides Field type and widget for giving consent on forms
 
+** GDPR View Export Log **
+
+* Integration with Views Data Export
+* Records each time someone exports specified views to CSV
+* Provides a list of the exports that have been done, and the users that are in them, and the ability to remove entries once the exported file has been deleted.
